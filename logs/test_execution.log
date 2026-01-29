@@ -1,0 +1,99 @@
+2026-01-29 17:08:48,918 - INFO - Test execution started
+2026-01-29 17:08:48,918 - INFO - Log file location: C:\Users\20fut\Desktop\ALL\TWD\ass6\logs\test_execution.log
+2026-01-29 17:08:49,080 - INFO - Loaded 6 test cases from Excel file
+2026-01-29 17:08:49,083 - INFO - Initializing Chrome on Windows 10
+2026-01-29 17:08:55,100 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:08:55,101 - INFO - [chrome] Testing user: standard_user | Expected: success
+2026-01-29 17:08:56,551 - INFO - [chrome] Navigated to application
+2026-01-29 17:08:58,884 - INFO - [chrome] Entered credentials
+2026-01-29 17:08:59,876 - INFO - [chrome] Clicked login button
+2026-01-29 17:09:01,838 - INFO - [chrome] Test passed for user: standard_user
+2026-01-29 17:09:01,840 - INFO - Closing browser session
+2026-01-29 17:09:03,781 - INFO - Initializing Chrome on Windows 10
+2026-01-29 17:09:08,904 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:09:08,906 - INFO - [chrome] Testing user: locked_out_user | Expected: locked
+2026-01-29 17:09:10,853 - INFO - [chrome] Navigated to application
+2026-01-29 17:09:12,567 - INFO - [chrome] Entered credentials
+2026-01-29 17:09:13,197 - INFO - [chrome] Clicked login button
+2026-01-29 17:09:14,940 - INFO - [chrome] Test passed for user: locked_out_user
+2026-01-29 17:09:14,941 - INFO - Closing browser session
+2026-01-29 17:09:17,296 - INFO - Initializing Chrome on Windows 10
+2026-01-29 17:09:22,705 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:09:22,706 - INFO - [chrome] Testing user: problem_user | Expected: success
+2026-01-29 17:09:24,079 - INFO - [chrome] Navigated to application
+2026-01-29 17:09:29,139 - INFO - [chrome] Entered credentials
+2026-01-29 17:09:29,929 - INFO - [chrome] Clicked login button
+2026-01-29 17:09:31,400 - INFO - [chrome] Test passed for user: problem_user
+2026-01-29 17:09:31,401 - INFO - Closing browser session
+2026-01-29 17:09:34,118 - INFO - Initializing Chrome on Windows 10
+2026-01-29 17:09:43,612 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:09:43,613 - INFO - [chrome] Testing user: performance_glitch_user | Expected: success
+2026-01-29 17:09:44,736 - INFO - [chrome] Navigated to application
+2026-01-29 17:09:47,839 - INFO - [chrome] Entered credentials
+2026-01-29 17:09:53,771 - INFO - [chrome] Clicked login button
+2026-01-29 17:09:55,253 - INFO - [chrome] Test passed for user: performance_glitch_user
+2026-01-29 17:09:55,254 - INFO - Closing browser session
+2026-01-29 17:09:57,036 - INFO - Initializing Chrome on Windows 10
+2026-01-29 17:10:04,179 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:10:04,180 - INFO - [chrome] Testing user: invalid_user | Expected: error
+2026-01-29 17:10:06,719 - INFO - [chrome] Navigated to application
+2026-01-29 17:10:10,176 - INFO - [chrome] Entered credentials
+2026-01-29 17:10:10,951 - INFO - [chrome] Clicked login button
+2026-01-29 17:10:12,688 - INFO - [chrome] Test passed for user: invalid_user | Error: Epic sadface: Username and password do not match any user in this service
+2026-01-29 17:10:12,689 - INFO - Closing browser session
+2026-01-29 17:10:15,162 - INFO - Initializing Chrome on Windows 10
+2026-01-29 17:10:22,617 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:10:22,617 - INFO - [chrome] Testing user: standard_user | Expected: error
+2026-01-29 17:10:25,545 - INFO - [chrome] Navigated to application
+2026-01-29 17:10:27,423 - INFO - [chrome] Entered credentials
+2026-01-29 17:10:28,206 - INFO - [chrome] Clicked login button
+2026-01-29 17:10:31,275 - INFO - [chrome] Test passed for user: standard_user | Error: Epic sadface: Username and password do not match any user in this service
+2026-01-29 17:10:31,276 - INFO - Closing browser session
+2026-01-29 17:10:34,109 - INFO - Initializing Firefox on Windows 10
+2026-01-29 17:10:49,911 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:10:49,912 - INFO - [firefox] Testing user: standard_user | Expected: success
+2026-01-29 17:10:51,242 - INFO - [firefox] Navigated to application
+2026-01-29 17:10:53,149 - INFO - [firefox] Entered credentials
+2026-01-29 17:10:53,820 - INFO - [firefox] Clicked login button
+2026-01-29 17:10:55,341 - INFO - [firefox] Test passed for user: standard_user
+2026-01-29 17:10:55,342 - INFO - Closing browser session
+2026-01-29 17:10:57,226 - INFO - Initializing Firefox on Windows 10
+2026-01-29 17:11:10,380 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:11:10,381 - INFO - [firefox] Testing user: locked_out_user | Expected: locked
+2026-01-29 17:11:11,776 - INFO - [firefox] Navigated to application
+2026-01-29 17:11:13,683 - INFO - [firefox] Entered credentials
+2026-01-29 17:11:14,267 - INFO - [firefox] Clicked login button
+2026-01-29 17:11:15,983 - INFO - [firefox] Test passed for user: locked_out_user
+2026-01-29 17:11:15,984 - INFO - Closing browser session
+2026-01-29 17:11:18,111 - INFO - Initializing Firefox on Windows 10
+2026-01-29 17:11:33,281 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:11:33,281 - INFO - [firefox] Testing user: problem_user | Expected: success
+2026-01-29 17:11:34,576 - INFO - [firefox] Navigated to application
+2026-01-29 17:11:37,029 - INFO - [firefox] Entered credentials
+2026-01-29 17:11:37,666 - INFO - [firefox] Clicked login button
+2026-01-29 17:11:39,133 - INFO - [firefox] Test passed for user: problem_user
+2026-01-29 17:11:39,134 - INFO - Closing browser session
+2026-01-29 17:11:41,039 - INFO - Initializing Firefox on Windows 10
+2026-01-29 17:11:52,123 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:11:52,124 - INFO - [firefox] Testing user: performance_glitch_user | Expected: success
+2026-01-29 17:11:53,300 - INFO - [firefox] Navigated to application
+2026-01-29 17:11:56,344 - INFO - [firefox] Entered credentials
+2026-01-29 17:12:02,886 - INFO - [firefox] Clicked login button
+2026-01-29 17:12:04,375 - INFO - [firefox] Test passed for user: performance_glitch_user
+2026-01-29 17:12:04,377 - INFO - Closing browser session
+2026-01-29 17:12:06,377 - INFO - Initializing Firefox on Windows 10
+2026-01-29 17:12:18,017 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:12:18,017 - INFO - [firefox] Testing user: invalid_user | Expected: error
+2026-01-29 17:12:19,047 - INFO - [firefox] Navigated to application
+2026-01-29 17:12:20,734 - INFO - [firefox] Entered credentials
+2026-01-29 17:12:21,333 - INFO - [firefox] Clicked login button
+2026-01-29 17:12:23,527 - INFO - [firefox] Test passed for user: invalid_user | Error: Epic sadface: Username and password do not match any user in this service
+2026-01-29 17:12:23,528 - INFO - Closing browser session
+2026-01-29 17:12:26,141 - INFO - Initializing Firefox on Windows 10
+2026-01-29 17:12:43,267 - INFO - Successfully connected to BrowserStack
+2026-01-29 17:12:43,268 - INFO - [firefox] Testing user: standard_user | Expected: error
+2026-01-29 17:12:44,527 - INFO - [firefox] Navigated to application
+2026-01-29 17:12:46,350 - INFO - [firefox] Entered credentials
+2026-01-29 17:12:46,986 - INFO - [firefox] Clicked login button
+2026-01-29 17:12:48,759 - INFO - [firefox] Test passed for user: standard_user | Error: Epic sadface: Username and password do not match any user in this service
+2026-01-29 17:12:48,761 - INFO - Closing browser session
