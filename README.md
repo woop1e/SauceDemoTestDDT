@@ -206,25 +206,6 @@ options.set_capability("bstack:options", {
 - Check internet connectivity
 - Review BrowserStack dashboard for session status
 
-## Assignment Requirements Compliance
-
-### Task 1: Data-Driven Testing
-- Website: https://www.saucedemo.com/
-- Test data stored in Excel (.xlsx format)
-- Excel file contains input data and expected results
-- Tests read data dynamically from Excel
-- Same test executes with multiple data sets
-- Assertions compare actual vs expected results
-- Execution results logged for each data set
-
-### Task 2: Cross-Browser Testing
-- Platform: BrowserStack
-- Automated mode execution
-- Tests run on Chrome and Firefox
-- Screenshots from BrowserStack available
-- Video recordings available on BrowserStack dashboard
-- Execution logs provided
-
 ## Repository Contents
 
 - Source code for automated tests
